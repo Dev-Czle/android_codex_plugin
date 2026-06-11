@@ -1,0 +1,7 @@
+interface:
+  display_name: "Android Document Edit"
+  short_description: "중괄호 지시를 문서 맥락에 맞게 반영"
+  default_prompt: "Android 기준으로 문서의 중괄호 지시를 반영해줘."
+
+policy:
+  allow_implicit_invocation: true

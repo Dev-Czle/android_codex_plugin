@@ -1,0 +1,7 @@
+interface:
+  display_name: "Android Android Interview"
+  short_description: "계획을 위험 중심으로 인터뷰하고 실행 명세로 정리"
+  default_prompt: "Android 기준으로 구현 전 인터뷰를 진행해줘."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Android PR-Review"
+  short_description: "PR 리뷰와 Copilot unresolved 항목을 추적"
+  default_prompt: "Android 기준으로 PR 리뷰 후속 조치를 확인해줘."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Android Android Workflow"
+  short_description: "Android 작업 규칙 적용"
+  default_prompt: "Android 기준으로 작업 규칙을 적용해줘."
+
+policy:
+  allow_implicit_invocation: false

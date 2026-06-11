@@ -1,0 +1,7 @@
+interface:
+  display_name: "Android Plan with Phase"
+  short_description: "구현 전 범위와 Phase, 검증 계획을 정리"
+  default_prompt: "Android 기준으로 Phase가 있는 구현 계획을 정리해줘."
+
+policy:
+  allow_implicit_invocation: true

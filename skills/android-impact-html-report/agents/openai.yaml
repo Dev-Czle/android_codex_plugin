@@ -1,0 +1,7 @@
+interface:
+  display_name: "Android Impact HTML Report"
+  short_description: "변경 영향도를 HTML 리포트로 분석"
+  default_prompt: "Android 기준으로 변경 영향도 HTML 리포트를 만들어줘."
+
+policy:
+  allow_implicit_invocation: true
